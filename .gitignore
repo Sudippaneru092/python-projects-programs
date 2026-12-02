@@ -1,0 +1,7 @@
+# ignore all . folders
+.*/
+.venv/
+#ignore specific file
+.env
+# ignore files with json extention
+*.json
